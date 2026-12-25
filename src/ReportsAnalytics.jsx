@@ -4,6 +4,8 @@ const API_BASE =
   import.meta.env.VITE_API_BASE ||
   'https://karan-clinic-automation.app.n8n.cloud/webhook'
 const ANALYTICS_URL = `${API_BASE}/analytics-report`
+const CLINIC_API_KEY = import.meta.env.VITE_CLINIC_API_KEY || ''
+
 const formatIsoDate = (dateObj) => {
   const y = dateObj.getFullYear()
   const m = String(dateObj.getMonth() + 1).padStart(2, '0')
@@ -146,7 +148,11 @@ export default function ReportsAnalytics() {
     setLoading(true)
     setError('')
     try {
-      const res = await fetch(ANALYTICS_URL)
+      const res = await fetch(ANALYTICS_URL, {
+        headers: {
+          'X-Clinic-Api-Key': CLINIC_API_KEY,
+        },
+      })
       if (!res.ok) throw new Error(`Failed to fetch analytics (${res.status})`)
       const json = await res.json()
       const payload = Array.isArray(json) ? json[0] : json

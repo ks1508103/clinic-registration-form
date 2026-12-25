@@ -4,6 +4,7 @@ const GET_PATIENTS_URL = 'https://karan-clinic-automation.app.n8n.cloud/webhook/
 const UPDATE_PATIENT_URL = 'https://karan-clinic-automation.app.n8n.cloud/webhook/update-patient';
 
 const STAFF_PASSCODE = import.meta.env.VITE_CLINIC_STAFF_CODE || 'clinic123';
+const CLINIC_API_KEY = import.meta.env.VITE_CLINIC_API_KEY || '';
 const PAGE_SIZE = 8;
 
 const emptyEditForm = {
@@ -65,7 +66,11 @@ export default function PatientManagement() {
     setLoading(true);
     setError('');
     try {
-      const res = await fetch(GET_PATIENTS_URL);
+      const res = await fetch(GET_PATIENTS_URL, {
+        headers: {
+          'X-Clinic-Api-Key': CLINIC_API_KEY,
+        },
+      });
       if (!res.ok) throw new Error(`Request failed (${res.status})`);
       const data = await res.json();
       const list = Array.isArray(data.patients) ? data.patients : [];
@@ -143,7 +148,10 @@ export default function PatientManagement() {
       };
       const res = await fetch(UPDATE_PATIENT_URL, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'X-Clinic-Api-Key': CLINIC_API_KEY,
+        },
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error(`Update failed (${res.status})`);
