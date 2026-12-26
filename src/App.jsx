@@ -42,6 +42,15 @@ const TRANSLATIONS = {
   en: {
     title: 'ClinicCare',
     subtitle: 'Patient Registration & Appointment Portal',
+    heroEyebrow: 'ClinicCare • EN / हिंदी / मराठी',
+    heroTitle: 'Calm, Fast Care & Zero Waiting-Room Chaos',
+    heroSubtitle: 'Register once, pick live doctor time slots, and manage visits behind a protected portal.',
+    heroCta: 'Book Appointment →',
+    tileRegister: 'Patient Registration',
+    tileBook: 'Live Slot Booking',
+    tileAppointments: 'My Appointments',
+    tileDoctor: 'Doctor Portal',
+    railLabel: 'ClinicCare • Powai',
     tabRegister: 'Register Patient',
     tabBook: 'Book Appointment',
     tabAppointments: 'My Appointments',
@@ -119,11 +128,25 @@ const TRANSLATIONS = {
     loginRequiredPatients: 'Please sign in via the Doctor Portal to access Patient Management.',
     loginRequiredReports: 'Please sign in via the Doctor Portal to view Reports & Analytics.',
     goToDoctorPortal: 'Go to Doctor Portal',
+    hoursTitle: 'Clinic Hours',
+    hoursLine1: 'Mon – Sat: 9:00 AM – 8:00 PM',
+    hoursLine2: 'Sunday: By Appointment Only',
+    privacyTitle: 'Patient Privacy',
+    privacyLine: 'Medical records and analytics are restricted to authorized doctors via login.',
     footer: 'ClinicCare Patient Registration & Appointment System',
   },
   hi: {
     title: 'ClinicCare',
     subtitle: 'रोगी पंजीकरण और अपॉइंटमेंट पोर्टल',
+    heroEyebrow: 'ClinicCare • EN / हिंदी / मराठी',
+    heroTitle: 'शांत, तेज़ देखभाल और बिना भीड़ का इंतज़ार',
+    heroSubtitle: 'एक बार पंजीकरण करें, उपलब्ध स्लॉट चुनें और सुरक्षित पोर्टल से मुलाक़ात प्रबंधित करें।',
+    heroCta: 'अपॉइंटमेंट बुक करें →',
+    tileRegister: 'रोगी पंजीकरण',
+    tileBook: 'लाइव स्लॉट बुकिंग',
+    tileAppointments: 'मेरे अपॉइंटमेंट',
+    tileDoctor: 'डॉक्टर पोर्टल',
+    railLabel: 'ClinicCare • पवई',
     tabRegister: 'रोगी पंजीकरण',
     tabBook: 'अपॉइंटमेंट बुक करें',
     tabAppointments: 'मेरे अपॉइंटमेंट',
@@ -201,11 +224,25 @@ const TRANSLATIONS = {
     loginRequiredPatients: 'रोगी प्रबंधन देखने के लिए कृपया डॉक्टर पोर्टल से लॉगिन करें।',
     loginRequiredReports: 'रिपोर्ट और विश्लेषण देखने के लिए कृपया डॉक्टर पोर्टल से लॉगिन करें।',
     goToDoctorPortal: 'डॉक्टर पोर्टल पर जाएं',
+    hoursTitle: 'क्लिनिक समय',
+    hoursLine1: 'सोम – शनि: 9:00 AM – 8:00 PM',
+    hoursLine2: 'रविवार: केवल अपॉइंटमेंट पर',
+    privacyTitle: 'रोगी गोपनीयता',
+    privacyLine: 'मेडिकल रिकॉर्ड और रिपोर्ट केवल लॉगिन किए हुए डॉक्टरों के लिए सुरक्षित हैं।',
     footer: 'ClinicCare रोगी पंजीकरण और अपॉइंटमेंट प्रणाली',
   },
   mr: {
     title: 'ClinicCare',
     subtitle: 'रुग्ण नोंदणी आणि अपॉइंटमेंट पोर्टल',
+    heroEyebrow: 'ClinicCare • EN / हिंदी / मराठी',
+    heroTitle: 'शांत, जलद उपचार आणि गर्दीशिवाय नियोजन',
+    heroSubtitle: 'एकदा नोंदणी करा, उपलब्ध स्लॉट निवडा आणि सुरक्षित पोर्टलवरून भेटी व्यवस्थापित करा.',
+    heroCta: 'अपॉइंटमेंट बुक करा →',
+    tileRegister: 'रुग्ण नोंदणी',
+    tileBook: 'लाइव्ह स्लॉट बुकिंग',
+    tileAppointments: 'माझ्या अपॉइंटमेंट्स',
+    tileDoctor: 'डॉक्टर पोर्टल',
+    railLabel: 'ClinicCare • पवई',
     tabRegister: 'रुग्ण नोंदणी',
     tabBook: 'अपॉइंटमेंट बुक करा',
     tabAppointments: 'माझ्या अपॉइंटमेंट्स',
@@ -283,6 +320,11 @@ const TRANSLATIONS = {
     loginRequiredPatients: 'रुग्ण व्यवस्थापन पाहण्यासाठी कृपया डॉक्टर पोर्टलमधून लॉगिन करा.',
     loginRequiredReports: 'अहवाल आणि विश्लेषण पाहण्यासाठी कृपया डॉक्टर पोर्टलमधून लॉगिन करा.',
     goToDoctorPortal: 'डॉक्टर पोर्टलवर जा',
+    hoursTitle: 'क्लिनिक वेळा',
+    hoursLine1: 'सोम – शनि: 9:00 AM – 8:00 PM',
+    hoursLine2: 'रविवार: केवळ अपॉइंटमेंटनुसार',
+    privacyTitle: 'रुग्ण गोपनीयता',
+    privacyLine: 'वैद्यकीय नोंदी आणि अहवाल केवळ लॉगिन केलेल्या डॉक्टरांसाठी सुरक्षित आहेत.',
     footer: 'ClinicCare रुग्ण नोंदणी आणि अपॉइंटमेंट प्रणाली',
   },
 }
@@ -383,6 +425,14 @@ function App() {
       : docAppointments.filter(
           (apt) => (apt.status || '').toLowerCase() === docStatusFilter.toLowerCase()
         )
+
+  const scrollToWorkspace = (tab) => {
+    setActiveTab(tab)
+    const el = document.getElementById('clinic-workspace')
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+  }
 
   const handleChange = (e) => {
     const { name, value } = e.target
@@ -762,700 +812,419 @@ function App() {
         </div>
       </header>
 
-      <main className="container">
-        <div className="tabs" role="tablist">
+      <section className="hero">
+        <div className="hero__inner">
+          <span className="hero__eyebrow">{t.heroEyebrow}</span>
+          <h2>{t.heroTitle}</h2>
+          <p>{t.heroSubtitle}</p>
           <button
             type="button"
-            role="tab"
-            className={`submit-btn ${activeTab === 'register' ? 'is-active' : ''}`}
-            onClick={() => setActiveTab('register')}
+            className="hero__cta"
+            onClick={() => scrollToWorkspace('book')}
           >
-            {t.tabRegister}
+            {t.heroCta}
           </button>
-          <button
-            type="button"
-            role="tab"
-            className={`submit-btn ${activeTab === 'book' ? 'is-active' : ''}`}
-            onClick={() => setActiveTab('book')}
-          >
-            {t.tabBook}
-          </button>
-          <button
-            type="button"
-            role="tab"
-            className={`submit-btn ${activeTab === 'appointments' ? 'is-active' : ''}`}
-            onClick={() => setActiveTab('appointments')}
-          >
-            {t.tabAppointments}
-          </button>
-          <button
-            type="button"
-            role="tab"
-            className={`submit-btn ${activeTab === 'doctor' ? 'is-active' : ''}`}
-            onClick={() => setActiveTab('doctor')}
-          >
-            {t.tabDoctor}
-          </button>
-
-          {doctorSession && (
-            <>
-              <button
-                type="button"
-                role="tab"
-                className={`submit-btn ${activeTab === 'patients' ? 'is-active' : ''}`}
-                onClick={() => setActiveTab('patients')}
-              >
-                {t.tabPatients}
-              </button>
-              <button
-                type="button"
-                role="tab"
-                className={`submit-btn ${activeTab === 'reports' ? 'is-active' : ''}`}
-                onClick={() => setActiveTab('reports')}
-              >
-                {t.tabReports}
-              </button>
-            </>
-          )}
         </div>
+      </section>
 
-        {activeTab === 'register' && (
-          <section className="card">
-            <div className="form-heading">
-              <h2>{t.heading}</h2>
-              <p>{t.subheading}</p>
-            </div>
+      <div className="feature-strip" aria-label="Quick clinic sections">
+        <button type="button" className="feature-tile" onClick={() => scrollToWorkspace('register')}>
+          {t.tileRegister}
+        </button>
+        <button type="button" className="feature-tile" onClick={() => scrollToWorkspace('book')}>
+          {t.tileBook}
+        </button>
+        <button type="button" className="feature-tile" onClick={() => scrollToWorkspace('appointments')}>
+          {t.tileAppointments}
+        </button>
+        <button type="button" className="feature-tile" onClick={() => scrollToWorkspace('doctor')}>
+          {t.tileDoctor}
+        </button>
+      </div>
 
-            <form onSubmit={handleSubmit} className="form">
-              <div className="field">
-                <label htmlFor="name">{t.nameLabel}</label>
-                <input
-                  id="name"
-                  type="text"
-                  name="name"
-                  placeholder={t.namePlaceholder}
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                />
+      <div id="clinic-workspace" className="workspace">
+        <aside className="rail" aria-hidden="true">{t.railLabel}</aside>
+
+        <main className="container">
+          <div className="tabs" role="tablist">
+            <button
+              type="button"
+              role="tab"
+              className={`submit-btn ${activeTab === 'register' ? 'is-active' : ''}`}
+              onClick={() => setActiveTab('register')}
+            >
+              {t.tabRegister}
+            </button>
+            <button
+              type="button"
+              role="tab"
+              className={`submit-btn ${activeTab === 'book' ? 'is-active' : ''}`}
+              onClick={() => setActiveTab('book')}
+            >
+              {t.tabBook}
+            </button>
+            <button
+              type="button"
+              role="tab"
+              className={`submit-btn ${activeTab === 'appointments' ? 'is-active' : ''}`}
+              onClick={() => setActiveTab('appointments')}
+            >
+              {t.tabAppointments}
+            </button>
+            <button
+              type="button"
+              role="tab"
+              className={`submit-btn ${activeTab === 'doctor' ? 'is-active' : ''}`}
+              onClick={() => setActiveTab('doctor')}
+            >
+              {t.tabDoctor}
+            </button>
+
+            {doctorSession && (
+              <>
+                <button
+                  type="button"
+                  role="tab"
+                  className={`submit-btn ${activeTab === 'patients' ? 'is-active' : ''}`}
+                  onClick={() => setActiveTab('patients')}
+                >
+                  {t.tabPatients}
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  className={`submit-btn ${activeTab === 'reports' ? 'is-active' : ''}`}
+                  onClick={() => setActiveTab('reports')}
+                >
+                  {t.tabReports}
+                </button>
+              </>
+            )}
+          </div>
+
+          {activeTab === 'register' && (
+            <section className="card">
+              <div className="form-heading">
+                <h2>{t.heading}</h2>
+                <p>{t.subheading}</p>
               </div>
 
-              <div className="field-row">
+              <form onSubmit={handleSubmit} className="form">
                 <div className="field">
-                  <label htmlFor="phone">{t.phoneLabel}</label>
+                  <label htmlFor="name">{t.nameLabel}</label>
                   <input
-                    id="phone"
+                    id="name"
+                    type="text"
+                    name="name"
+                    placeholder={t.namePlaceholder}
+                    value={formData.name}
+                    onChange={handleChange}
+                    required
+                  />
+                </div>
+
+                <div className="field-row">
+                  <div className="field">
+                    <label htmlFor="phone">{t.phoneLabel}</label>
+                    <input
+                      id="phone"
+                      type="tel"
+                      name="phone"
+                      placeholder={t.phonePlaceholder}
+                      pattern="[0-9]{10}"
+                      maxLength={10}
+                      inputMode="numeric"
+                      value={formData.phone}
+                      onChange={handleChange}
+                      required
+                    />
+                    <span className="field__hint">
+                      {t.phoneHint} ({formData.phone.length}/10)
+                    </span>
+                  </div>
+
+                  <div className="field">
+                    <label htmlFor="email">{t.emailLabel}</label>
+                    <input
+                      id="email"
+                      type="email"
+                      name="email"
+                      placeholder={t.emailPlaceholder}
+                      value={formData.email}
+                      onChange={handleChange}
+                    />
+                  </div>
+                </div>
+
+                <div className="field-row">
+                  <div className="field">
+                    <label htmlFor="age">{t.ageLabel}</label>
+                    <input
+                      id="age"
+                      type="number"
+                      name="age"
+                      placeholder={t.agePlaceholder}
+                      min="1"
+                      max="120"
+                      value={formData.age}
+                      onChange={handleChange}
+                      required
+                    />
+                  </div>
+
+                  <div className="field">
+                    <label htmlFor="gender">{t.genderLabel}</label>
+                    <select
+                      id="gender"
+                      name="gender"
+                      value={formData.gender}
+                      onChange={handleChange}
+                      required
+                    >
+                      <option value="">{t.genderPlaceholder}</option>
+                      <option value="Male">{t.male}</option>
+                      <option value="Female">{t.female}</option>
+                      <option value="Other">{t.other}</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div className="field">
+                  <label htmlFor="reason">{t.reasonLabel}</label>
+                  <textarea
+                    id="reason"
+                    name="reason"
+                    rows={3}
+                    placeholder={t.reasonPlaceholder}
+                    value={formData.reason}
+                    onChange={handleChange}
+                    required
+                  />
+                </div>
+
+                <button type="submit" className="submit-btn" disabled={loading}>
+                  {loading ? t.submitting : t.submit}
+                </button>
+
+                {status && (
+                  <div
+                    role="status"
+                    className={`status ${status.type === 'success' ? 'status--success' : 'status--error'}`}
+                  >
+                    <div><strong>{status.text}</strong></div>
+                    {status.type === 'success' && status.patientId && (
+                      <div>{t.patientIdLabel}: <strong>{status.patientId}</strong></div>
+                    )}
+                    {status.type === 'success' && status.note && (
+                      <div>{status.note}</div>
+                    )}
+                  </div>
+                )}
+              </form>
+            </section>
+          )}
+
+          {activeTab === 'book' && (
+            <section className="card">
+              <div className="form-heading">
+                <h2>{t.bookHeading}</h2>
+                <p>{t.bookSubheading}</p>
+              </div>
+
+              <form onSubmit={handleBookSubmit} className="form">
+                <div className="field-row">
+                  <div className="field">
+                    <label htmlFor="book-doctor">{t.doctorLabel}</label>
+                    <select
+                      id="book-doctor"
+                      value={bookingForm.doctorId}
+                      onChange={(e) => setBookingForm((p) => ({ ...p, doctorId: e.target.value }))}
+                    >
+                      {doctors.map((d) => (
+                        <option key={d.id} value={d.id}>
+                          {d.name} ({d.specialty})
+                        </option>
+                      ))}
+                    </select>
+                    {doctorSchedule?.workingDays && (
+                      <span className="field__hint">
+                        <strong>Days:</strong> {doctorSchedule.workingDays} |{' '}
+                        <strong>Timings:</strong> {doctorSchedule.startTime} – {doctorSchedule.endTime}
+                        {doctorSchedule.breakTime ? ` (Break: ${doctorSchedule.breakTime})` : ''}
+                      </span>
+                    )}
+                  </div>
+
+                  <div className="field">
+                    <label htmlFor="book-date">{t.dateLabel}</label>
+                    <input
+                      id="book-date"
+                      type="date"
+                      min={getTodayIso()}
+                      value={bookingForm.date}
+                      onChange={(e) => setBookingForm((p) => ({ ...p, date: e.target.value }))}
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div className="field">
+                  <label>{t.slotsLabel}</label>
+                  {slotsLoading ? (
+                    <p>{t.loadingSlots}</p>
+                  ) : slotsError ? (
+                    <p className="status status--error">{slotsError}</p>
+                  ) : slots.length === 0 ? (
+                    <div>
+                      <p>{doctorSchedule?.message || t.noSlots}</p>
+                      {bookingForm.doctorId === 'DR03' && (
+                        <p className="field__hint">{t.dr03Hint}</p>
+                      )}
+                    </div>
+                  ) : (
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                      {slots.map((slot) => (
+                        <button
+                          key={slot}
+                          type="button"
+                          className={`lang-switch__btn ${bookingForm.time === slot ? 'is-active' : ''}`}
+                          onClick={() => setBookingForm((p) => ({ ...p, time: slot }))}
+                        >
+                          {slot}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <div className="field-row">
+                  <div className="field">
+                    <label htmlFor="book-pid">{t.bookPatientIdLabel}</label>
+                    <input
+                      id="book-pid"
+                      type="text"
+                      placeholder={t.bookPatientIdPlaceholder}
+                      value={bookingForm.patientId}
+                      onChange={(e) => setBookingForm((p) => ({ ...p, patientId: e.target.value }))}
+                      required
+                    />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="book-name">{t.nameLabel}</label>
+                    <input
+                      id="book-name"
+                      type="text"
+                      placeholder={t.namePlaceholder}
+                      value={bookingForm.patientName}
+                      onChange={(e) => setBookingForm((p) => ({ ...p, patientName: e.target.value }))}
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div className="field">
+                  <label htmlFor="book-phone">{t.phoneLabel}</label>
+                  <input
+                    id="book-phone"
                     type="tel"
-                    name="phone"
                     placeholder={t.phonePlaceholder}
                     pattern="[0-9]{10}"
                     maxLength={10}
                     inputMode="numeric"
-                    value={formData.phone}
-                    onChange={handleChange}
+                    value={bookingForm.phone}
+                    onChange={(e) =>
+                      setBookingForm((p) => ({
+                        ...p,
+                        phone: e.target.value.replace(/\D/g, '').slice(0, 10),
+                      }))
+                    }
                     required
                   />
                   <span className="field__hint">
-                    {t.phoneHint} ({formData.phone.length}/10)
+                    {t.phoneHint} ({bookingForm.phone.length}/10)
                   </span>
                 </div>
 
                 <div className="field">
-                  <label htmlFor="email">{t.emailLabel}</label>
+                  <label htmlFor="book-reason">{t.reasonLabel}</label>
                   <input
-                    id="email"
-                    type="email"
-                    name="email"
-                    placeholder={t.emailPlaceholder}
-                    value={formData.email}
-                    onChange={handleChange}
-                  />
-                </div>
-              </div>
-
-              <div className="field-row">
-                <div className="field">
-                  <label htmlFor="age">{t.ageLabel}</label>
-                  <input
-                    id="age"
-                    type="number"
-                    name="age"
-                    placeholder={t.agePlaceholder}
-                    min="1"
-                    max="120"
-                    value={formData.age}
-                    onChange={handleChange}
+                    id="book-reason"
+                    type="text"
+                    placeholder={t.bookReasonPlaceholder}
+                    value={bookingForm.reason}
+                    onChange={(e) => setBookingForm((p) => ({ ...p, reason: e.target.value }))}
                     required
                   />
                 </div>
 
-                <div className="field">
-                  <label htmlFor="gender">{t.genderLabel}</label>
-                  <select
-                    id="gender"
-                    name="gender"
-                    value={formData.gender}
-                    onChange={handleChange}
-                    required
+                <button type="submit" className="submit-btn" disabled={bookingLoading || !bookingForm.time}>
+                  {bookingLoading ? t.booking : t.bookSubmit}
+                </button>
+
+                {bookingStatus && (
+                  <div
+                    role="status"
+                    className={`status ${bookingStatus.type === 'success' ? 'status--success' : 'status--error'}`}
                   >
-                    <option value="">{t.genderPlaceholder}</option>
-                    <option value="Male">{t.male}</option>
-                    <option value="Female">{t.female}</option>
-                    <option value="Other">{t.other}</option>
-                  </select>
-                </div>
-              </div>
-
-              <div className="field">
-                <label htmlFor="reason">{t.reasonLabel}</label>
-                <textarea
-                  id="reason"
-                  name="reason"
-                  rows={3}
-                  placeholder={t.reasonPlaceholder}
-                  value={formData.reason}
-                  onChange={handleChange}
-                  required
-                />
-              </div>
-
-              <button type="submit" className="submit-btn" disabled={loading}>
-                {loading ? t.submitting : t.submit}
-              </button>
-
-              {status && (
-                <div
-                  role="status"
-                  className={`status ${status.type === 'success' ? 'status--success' : 'status--error'}`}
-                >
-                  <div><strong>{status.text}</strong></div>
-                  {status.type === 'success' && status.patientId && (
-                    <div>{t.patientIdLabel}: <strong>{status.patientId}</strong></div>
-                  )}
-                  {status.type === 'success' && status.note && (
-                    <div>{status.note}</div>
-                  )}
-                </div>
-              )}
-            </form>
-          </section>
-        )}
-
-        {activeTab === 'book' && (
-          <section className="card">
-            <div className="form-heading">
-              <h2>{t.bookHeading}</h2>
-              <p>{t.bookSubheading}</p>
-            </div>
-
-            <form onSubmit={handleBookSubmit} className="form">
-              <div className="field-row">
-                <div className="field">
-                  <label htmlFor="book-doctor">{t.doctorLabel}</label>
-                  <select
-                    id="book-doctor"
-                    value={bookingForm.doctorId}
-                    onChange={(e) => setBookingForm((p) => ({ ...p, doctorId: e.target.value }))}
-                  >
-                    {doctors.map((d) => (
-                      <option key={d.id} value={d.id}>
-                        {d.name} ({d.specialty})
-                      </option>
-                    ))}
-                  </select>
-                  {doctorSchedule?.workingDays && (
-                    <span className="field__hint">
-                      <strong>Days:</strong> {doctorSchedule.workingDays} |{' '}
-                      <strong>Timings:</strong> {doctorSchedule.startTime} – {doctorSchedule.endTime}
-                      {doctorSchedule.breakTime ? ` (Break: ${doctorSchedule.breakTime})` : ''}
-                    </span>
-                  )}
-                </div>
-
-                <div className="field">
-                  <label htmlFor="book-date">{t.dateLabel}</label>
-                  <input
-                    id="book-date"
-                    type="date"
-                    min={getTodayIso()}
-                    value={bookingForm.date}
-                    onChange={(e) => setBookingForm((p) => ({ ...p, date: e.target.value }))}
-                    required
-                  />
-                </div>
-              </div>
-
-              <div className="field">
-                <label>{t.slotsLabel}</label>
-                {slotsLoading ? (
-                  <p>{t.loadingSlots}</p>
-                ) : slotsError ? (
-                  <p className="status status--error">{slotsError}</p>
-                ) : slots.length === 0 ? (
-                  <div>
-                    <p>{doctorSchedule?.message || t.noSlots}</p>
-                    {bookingForm.doctorId === 'DR03' && (
-                      <p className="field__hint">{t.dr03Hint}</p>
+                    <div><strong>{bookingStatus.text}</strong></div>
+                    {bookingStatus.appointmentId && (
+                      <div>{t.appointmentIdLabel}: <strong>{bookingStatus.appointmentId}</strong></div>
                     )}
                   </div>
-                ) : (
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                    {slots.map((slot) => (
-                      <button
-                        key={slot}
-                        type="button"
-                        className={`lang-switch__btn ${bookingForm.time === slot ? 'is-active' : ''}`}
-                        onClick={() => setBookingForm((p) => ({ ...p, time: slot }))}
-                      >
-                        {slot}
-                      </button>
-                    ))}
-                  </div>
                 )}
+              </form>
+            </section>
+          )}
+
+          {activeTab === 'appointments' && (
+            <section className="card">
+              <div className="form-heading">
+                <h2>{t.myHeading}</h2>
+                <p>{t.mySubheading}</p>
               </div>
 
-              <div className="field-row">
+              <div className="field-row" style={{ marginBottom: '16px' }}>
                 <div className="field">
-                  <label htmlFor="book-pid">{t.bookPatientIdLabel}</label>
+                  <label htmlFor="lookup-pid">{t.bookPatientIdLabel}</label>
                   <input
-                    id="book-pid"
+                    id="lookup-pid"
                     type="text"
                     placeholder={t.bookPatientIdPlaceholder}
-                    value={bookingForm.patientId}
-                    onChange={(e) => setBookingForm((p) => ({ ...p, patientId: e.target.value }))}
-                    required
+                    value={lookupPatientId}
+                    onChange={(e) => setLookupPatientId(e.target.value)}
                   />
                 </div>
-                <div className="field">
-                  <label htmlFor="book-name">{t.nameLabel}</label>
-                  <input
-                    id="book-name"
-                    type="text"
-                    placeholder={t.namePlaceholder}
-                    value={bookingForm.patientName}
-                    onChange={(e) => setBookingForm((p) => ({ ...p, patientName: e.target.value }))}
-                    required
-                  />
+                <div className="field" style={{ alignSelf: 'flex-end' }}>
+                  <button
+                    type="button"
+                    className="submit-btn"
+                    onClick={() => fetchAppointments(lookupPatientId)}
+                    disabled={apptsLoading || !lookupPatientId.trim()}
+                  >
+                    {apptsLoading ? t.loadingAppts : t.lookupBtn}
+                  </button>
                 </div>
               </div>
 
-              <div className="field">
-                <label htmlFor="book-phone">{t.phoneLabel}</label>
-                <input
-                  id="book-phone"
-                  type="tel"
-                  placeholder={t.phonePlaceholder}
-                  pattern="[0-9]{10}"
-                  maxLength={10}
-                  inputMode="numeric"
-                  value={bookingForm.phone}
-                  onChange={(e) =>
-                    setBookingForm((p) => ({
-                      ...p,
-                      phone: e.target.value.replace(/\D/g, '').slice(0, 10),
-                    }))
-                  }
-                  required
-                />
-                <span className="field__hint">
-                  {t.phoneHint} ({bookingForm.phone.length}/10)
-                </span>
-              </div>
-
-              <div className="field">
-                <label htmlFor="book-reason">{t.reasonLabel}</label>
-                <input
-                  id="book-reason"
-                  type="text"
-                  placeholder={t.bookReasonPlaceholder}
-                  value={bookingForm.reason}
-                  onChange={(e) => setBookingForm((p) => ({ ...p, reason: e.target.value }))}
-                  required
-                />
-              </div>
-
-              <button type="submit" className="submit-btn" disabled={bookingLoading || !bookingForm.time}>
-                {bookingLoading ? t.booking : t.bookSubmit}
-              </button>
-
-              {bookingStatus && (
+              {apptMessage && (
                 <div
                   role="status"
-                  className={`status ${bookingStatus.type === 'success' ? 'status--success' : 'status--error'}`}
+                  className={`status ${apptMessage.type === 'success' ? 'status--success' : 'status--error'}`}
+                  style={{ marginBottom: '12px' }}
                 >
-                  <div><strong>{bookingStatus.text}</strong></div>
-                  {bookingStatus.appointmentId && (
-                    <div>{t.appointmentIdLabel}: <strong>{bookingStatus.appointmentId}</strong></div>
-                  )}
+                  {apptMessage.text}
                 </div>
               )}
-            </form>
-          </section>
-        )}
 
-        {activeTab === 'appointments' && (
-          <section className="card">
-            <div className="form-heading">
-              <h2>{t.myHeading}</h2>
-              <p>{t.mySubheading}</p>
-            </div>
-
-            <div className="field-row" style={{ marginBottom: '16px' }}>
-              <div className="field">
-                <label htmlFor="lookup-pid">{t.bookPatientIdLabel}</label>
-                <input
-                  id="lookup-pid"
-                  type="text"
-                  placeholder={t.bookPatientIdPlaceholder}
-                  value={lookupPatientId}
-                  onChange={(e) => setLookupPatientId(e.target.value)}
-                />
-              </div>
-              <div className="field" style={{ alignSelf: 'flex-end' }}>
-                <button
-                  type="button"
-                  className="submit-btn"
-                  onClick={() => fetchAppointments(lookupPatientId)}
-                  disabled={apptsLoading || !lookupPatientId.trim()}
-                >
-                  {apptsLoading ? t.loadingAppts : t.lookupBtn}
-                </button>
-              </div>
-            </div>
-
-            {apptMessage && (
-              <div
-                role="status"
-                className={`status ${apptMessage.type === 'success' ? 'status--success' : 'status--error'}`}
-                style={{ marginBottom: '12px' }}
-              >
-                {apptMessage.text}
-              </div>
-            )}
-
-            {appointments.length === 0 && !apptsLoading ? (
-              <p>{t.noAppts}</p>
-            ) : (
-              <div style={{ display: 'grid', gap: '10px' }}>
-                {appointments.map((apt, idx) => {
-                  const apptId = apt.appointmentId || apt.id || `apt-${idx}`
-                  return (
-                    <div
-                      key={apptId}
-                      style={{
-                        border: '1px solid var(--border)',
-                        borderRadius: '10px',
-                        padding: '12px',
-                        background: '#ffffff',
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'center',
-                        flexWrap: 'wrap',
-                        gap: '12px',
-                      }}
-                    >
-                      <div>
-                        <div><strong>{apptId}</strong> — {apt.doctorName}</div>
-                        <div>{apt.date} at {apt.time} | {apt.reason}</div>
-                        <div>Status: <strong>{apt.status}</strong></div>
-                      </div>
-                      {apt.status !== 'Cancelled' && apt.status !== 'Completed' && (
-                        <button
-                          type="button"
-                          className="lang-switch__btn"
-                          disabled={cancellingId === apptId}
-                          onClick={() => handleCancel(apptId)}
-                        >
-                          {cancellingId === apptId ? t.cancelling : t.cancelBtn}
-                        </button>
-                      )}
-                    </div>
-                  )
-                })}
-              </div>
-            )}
-          </section>
-        )}
-
-        {activeTab === 'doctor' && (
-          <section className="card">
-            {!doctorSession ? (
-              <>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '16px' }}>
-                  <button
-                    type="button"
-                    className={`submit-btn ${docAuthMode === 'login' ? 'is-active' : ''}`}
-                    onClick={() => {
-                      setDocAuthMode('login')
-                      setDocError('')
-                      setDocSuccess('')
-                    }}
-                  >
-                    Doctor Login
-                  </button>
-                  <button
-                    type="button"
-                    className={`submit-btn ${docAuthMode === 'register' ? 'is-active' : ''}`}
-                    onClick={() => {
-                      setDocAuthMode('register')
-                      setDocError('')
-                      setDocSuccess('')
-                    }}
-                  >
-                    Doctor Register
-                  </button>
-                </div>
-
-                {docAuthMode === 'login' ? (
-                  <>
-                    <div className="form-heading">
-                      <h2>{t.doctorLoginHeading}</h2>
-                      <p>{t.doctorLoginSubheading}</p>
-                    </div>
-
-                    <form onSubmit={handleDoctorLogin} className="form">
-                      <div className="field">
-                        <label htmlFor="doc-email">{t.emailLabel}</label>
-                        <input
-                          id="doc-email"
-                          type="email"
-                          placeholder={t.doctorEmailPlaceholder}
-                          value={docEmail}
-                          onChange={(e) => setDocEmail(e.target.value)}
-                          required
-                        />
-                      </div>
-
-                      <div className="field">
-                        <label htmlFor="doc-password">{t.doctorPasswordLabel}</label>
-                        <input
-                          id="doc-password"
-                          type="password"
-                          placeholder={t.doctorPasswordPlaceholder}
-                          value={docPassword}
-                          onChange={(e) => setDocPassword(e.target.value)}
-                          required
-                        />
-                      </div>
-
-                      {docError && (
-                        <div role="status" className="status status--error">
-                          {docError}
-                        </div>
-                      )}
-
-                      <button type="submit" className="submit-btn" disabled={docLoading}>
-                        {docLoading ? t.doctorLoggingIn : t.doctorLoginBtn}
-                      </button>
-                    </form>
-                  </>
-                ) : (
-                  <>
-                    <div className="form-heading">
-                      <h2>Doctor Registration</h2>
-                      <p>Register your account. Admin will approve it in Google Sheets before you can log in.</p>
-                    </div>
-
-                    <form onSubmit={handleDoctorRegister} className="form">
-                      <div className="field-row">
-                        <div className="field">
-                          <label htmlFor="doc-reg-name">Doctor Full Name</label>
-                          <input
-                            id="doc-reg-name"
-                            type="text"
-                            placeholder="e.g. Dr. Sneha Patil"
-                            value={docRegForm.doctorName}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, doctorName: e.target.value }))}
-                            required
-                          />
-                        </div>
-                        <div className="field">
-                          <label htmlFor="doc-reg-specialty">Specialty</label>
-                          <input
-                            id="doc-reg-specialty"
-                            type="text"
-                            placeholder="e.g. Pediatrician"
-                            value={docRegForm.specialty}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, specialty: e.target.value }))}
-                            required
-                          />
-                        </div>
-                      </div>
-
-                      <div className="field-row">
-                        <div className="field">
-                          <label htmlFor="doc-reg-email">Email Address</label>
-                          <input
-                            id="doc-reg-email"
-                            type="email"
-                            placeholder="doctor@clinic.com"
-                            value={docRegForm.email}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, email: e.target.value }))}
-                            required
-                          />
-                        </div>
-                        <div className="field">
-                          <label htmlFor="doc-reg-password">Password</label>
-                          <input
-                            id="doc-reg-password"
-                            type="password"
-                            placeholder="Create a password"
-                            value={docRegForm.password}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, password: e.target.value }))}
-                            required
-                          />
-                        </div>
-                      </div>
-
-                      <div className="field">
-                        <label htmlFor="doc-reg-days">Working Days</label>
-                        <input
-                          id="doc-reg-days"
-                          type="text"
-                          placeholder="Mon,Tue,Wed,Thu,Fri"
-                          value={docRegForm.workingDays}
-                          onChange={(e) => setDocRegForm((p) => ({ ...p, workingDays: e.target.value }))}
-                          required
-                        />
-                      </div>
-
-                      <div className="field-row">
-                        <div className="field">
-                          <label htmlFor="doc-reg-start">Start Time</label>
-                          <input
-                            id="doc-reg-start"
-                            type="time"
-                            value={docRegForm.startTime}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, startTime: e.target.value }))}
-                            required
-                          />
-                        </div>
-                        <div className="field">
-                          <label htmlFor="doc-reg-end">End Time</label>
-                          <input
-                            id="doc-reg-end"
-                            type="time"
-                            value={docRegForm.endTime}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, endTime: e.target.value }))}
-                            required
-                          />
-                        </div>
-                      </div>
-
-                      <div className="field-row">
-                        <div className="field">
-                          <label htmlFor="doc-reg-duration">Slot Duration (mins)</label>
-                          <input
-                            id="doc-reg-duration"
-                            type="number"
-                            min="10"
-                            max="120"
-                            value={docRegForm.slotDuration}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, slotDuration: e.target.value }))}
-                            required
-                          />
-                        </div>
-                        <div className="field">
-                          <label htmlFor="doc-reg-break">Break Time</label>
-                          <input
-                            id="doc-reg-break"
-                            type="text"
-                            placeholder="13:00-14:00"
-                            value={docRegForm.breakTime}
-                            onChange={(e) => setDocRegForm((p) => ({ ...p, breakTime: e.target.value }))}
-                          />
-                        </div>
-                      </div>
-
-                      {docError && (
-                        <div role="status" className="status status--error">
-                          {docError}
-                        </div>
-                      )}
-                      {docSuccess && (
-                        <div role="status" className="status status--success">
-                          {docSuccess}
-                        </div>
-                      )}
-
-                      <button type="submit" className="submit-btn" disabled={docLoading}>
-                        {docLoading ? 'Registering...' : 'Register Doctor'}
-                      </button>
-                    </form>
-                  </>
-                )}
-              </>
-            ) : (
-              <div>
-                <div
-                  style={{
-                    display: 'flex',
-                    justifyContent: 'space-between',
-                    alignItems: 'center',
-                    flexWrap: 'wrap',
-                    gap: '12px',
-                    marginBottom: '16px',
-                  }}
-                >
-                  <div className="form-heading" style={{ marginBottom: 0, textAlign: 'left' }}>
-                    <h2>{doctorSession.doctorName}</h2>
-                    <p>
-                      {doctorSession.specialty} ({doctorSession.doctorId})
-                    </p>
-                  </div>
-                  <div style={{ display: 'flex', gap: '8px' }}>
-                    <button
-                      type="button"
-                      className="lang-switch__btn"
-                      onClick={() => fetchDoctorAppointments(doctorSession.doctorId)}
-                      disabled={docLoading}
-                    >
-                      {t.doctorRefreshBtn}
-                    </button>
-                    <button
-                      type="button"
-                      className="lang-switch__btn"
-                      onClick={() => {
-                        setDoctorSession(null)
-                        setDocAppointments([])
-                        setDocError('')
-                        setActiveTab('doctor')
-                      }}
-                    >
-                      {t.doctorLogoutBtn}
-                    </button>
-                  </div>
-                </div>
-
-                {/* Status filter pills */}
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '16px' }}>
-                  {DOCTOR_STATUS_FILTERS.map((statusName) => (
-                    <button
-                      key={statusName}
-                      type="button"
-                      className={`lang-switch__btn ${docStatusFilter === statusName ? 'is-active' : ''}`}
-                      onClick={() => setDocStatusFilter(statusName)}
-                    >
-                      {statusName}
-                    </button>
-                  ))}
-                </div>
-
-                {docError && (
-                  <div role="status" className="status status--error" style={{ marginBottom: '12px' }}>
-                    {docError}
-                  </div>
-                )}
-
-                {docLoading ? (
-                  <p>{t.loadingAppts}</p>
-                ) : filteredDocAppointments.length === 0 ? (
-                  <p>{t.doctorNoAppts}</p>
-                ) : (
-                  <div style={{ display: 'grid', gap: '10px' }}>
-                    {filteredDocAppointments.map((apt) => (
+              {appointments.length === 0 && !apptsLoading ? (
+                <p>{t.noAppts}</p>
+              ) : (
+                <div style={{ display: 'grid', gap: '10px' }}>
+                  {appointments.map((apt, idx) => {
+                    const apptId = apt.appointmentId || apt.id || `apt-${idx}`
+                    return (
                       <div
-                        key={apt.appointmentId}
+                        key={apptId}
                         style={{
                           border: '1px solid var(--border)',
                           borderRadius: '10px',
@@ -1469,106 +1238,437 @@ function App() {
                         }}
                       >
                         <div>
-                          <div>
-                            <strong>{apt.patientName || apt.patientId}</strong> ({apt.appointmentId})
+                          <div><strong>{apptId}</strong> — {apt.doctorName}</div>
+                          <div>{apt.date} at {apt.time} | {apt.reason}</div>
+                          <div>Status: <strong>{apt.status}</strong></div>
+                        </div>
+                        {apt.status !== 'Cancelled' && apt.status !== 'Completed' && (
+                          <button
+                            type="button"
+                            className="lang-switch__btn"
+                            disabled={cancellingId === apptId}
+                            onClick={() => handleCancel(apptId)}
+                          >
+                            {cancellingId === apptId ? t.cancelling : t.cancelBtn}
+                          </button>
+                        )}
+                      </div>
+                    )
+                  })}
+                </div>
+              )}
+            </section>
+          )}
+
+          {activeTab === 'doctor' && (
+            <section className="card">
+              {!doctorSession ? (
+                <>
+                  <div style={{ display: 'flex', gap: '8px', marginBottom: '16px' }}>
+                    <button
+                      type="button"
+                      className={`submit-btn ${docAuthMode === 'login' ? 'is-active' : ''}`}
+                      onClick={() => {
+                        setDocAuthMode('login')
+                        setDocError('')
+                        setDocSuccess('')
+                      }}
+                    >
+                      Doctor Login
+                    </button>
+                    <button
+                      type="button"
+                      className={`submit-btn ${docAuthMode === 'register' ? 'is-active' : ''}`}
+                      onClick={() => {
+                        setDocAuthMode('register')
+                        setDocError('')
+                        setDocSuccess('')
+                      }}
+                    >
+                      Doctor Register
+                    </button>
+                  </div>
+
+                  {docAuthMode === 'login' ? (
+                    <>
+                      <div className="form-heading">
+                        <h2>{t.doctorLoginHeading}</h2>
+                        <p>{t.doctorLoginSubheading}</p>
+                      </div>
+
+                      <form onSubmit={handleDoctorLogin} className="form">
+                        <div className="field">
+                          <label htmlFor="doc-email">{t.emailLabel}</label>
+                          <input
+                            id="doc-email"
+                            type="email"
+                            placeholder={t.doctorEmailPlaceholder}
+                            value={docEmail}
+                            onChange={(e) => setDocEmail(e.target.value)}
+                            required
+                          />
+                        </div>
+
+                        <div className="field">
+                          <label htmlFor="doc-password">{t.doctorPasswordLabel}</label>
+                          <input
+                            id="doc-password"
+                            type="password"
+                            placeholder={t.doctorPasswordPlaceholder}
+                            value={docPassword}
+                            onChange={(e) => setDocPassword(e.target.value)}
+                            required
+                          />
+                        </div>
+
+                        {docError && (
+                          <div role="status" className="status status--error">
+                            {docError}
                           </div>
-                          <div>
-                            {apt.date} at {apt.time} | Phone: {apt.phone || 'N/A'}
+                        )}
+
+                        <button type="submit" className="submit-btn" disabled={docLoading}>
+                          {docLoading ? t.doctorLoggingIn : t.doctorLoginBtn}
+                        </button>
+                      </form>
+                    </>
+                  ) : (
+                    <>
+                      <div className="form-heading">
+                        <h2>Doctor Registration</h2>
+                        <p>Register your account. Admin will approve it in Google Sheets before you can log in.</p>
+                      </div>
+
+                      <form onSubmit={handleDoctorRegister} className="form">
+                        <div className="field-row">
+                          <div className="field">
+                            <label htmlFor="doc-reg-name">Doctor Full Name</label>
+                            <input
+                              id="doc-reg-name"
+                              type="text"
+                              placeholder="e.g. Dr. Sneha Patil"
+                              value={docRegForm.doctorName}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, doctorName: e.target.value }))}
+                              required
+                            />
                           </div>
-                          {apt.reason && <div>{apt.reason}</div>}
-                          <div>
-                            Status: <strong>{apt.status}</strong>
+                          <div className="field">
+                            <label htmlFor="doc-reg-specialty">Specialty</label>
+                            <input
+                              id="doc-reg-specialty"
+                              type="text"
+                              placeholder="e.g. Pediatrician"
+                              value={docRegForm.specialty}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, specialty: e.target.value }))}
+                              required
+                            />
                           </div>
                         </div>
 
-                        <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
-                          <button
-                            type="button"
-                            className="lang-switch__btn"
-                            disabled={updatingAptId === apt.appointmentId}
-                            onClick={() => updateAppointmentStatus(apt.appointmentId, 'Confirmed')}
-                          >
-                            {updatingAptId === apt.appointmentId ? t.updatingBtn : t.approveBtn}
-                          </button>
-                          <button
-                            type="button"
-                            className="lang-switch__btn"
-                            disabled={updatingAptId === apt.appointmentId}
-                            onClick={() => updateAppointmentStatus(apt.appointmentId, 'Rejected')}
-                          >
-                            {t.rejectBtn}
-                          </button>
-                          <button
-                            type="button"
-                            className="lang-switch__btn"
-                            disabled={updatingAptId === apt.appointmentId}
-                            onClick={() => updateAppointmentStatus(apt.appointmentId, 'Completed')}
-                          >
-                            {t.completeBtn}
-                          </button>
-                          <button
-                            type="button"
-                            className="lang-switch__btn"
-                            disabled={updatingAptId === apt.appointmentId}
-                            onClick={() => updateAppointmentStatus(apt.appointmentId, 'No-Show')}
-                          >
-                            {t.noShowBtn}
-                          </button>
+                        <div className="field-row">
+                          <div className="field">
+                            <label htmlFor="doc-reg-email">Email Address</label>
+                            <input
+                              id="doc-reg-email"
+                              type="email"
+                              placeholder="doctor@clinic.com"
+                              value={docRegForm.email}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, email: e.target.value }))}
+                              required
+                            />
+                          </div>
+                          <div className="field">
+                            <label htmlFor="doc-reg-password">Password</label>
+                            <input
+                              id="doc-reg-password"
+                              type="password"
+                              placeholder="Create a password"
+                              value={docRegForm.password}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, password: e.target.value }))}
+                              required
+                            />
+                          </div>
                         </div>
-                      </div>
+
+                        <div className="field">
+                          <label htmlFor="doc-reg-days">Working Days</label>
+                          <input
+                            id="doc-reg-days"
+                            type="text"
+                            placeholder="Mon,Tue,Wed,Thu,Fri"
+                            value={docRegForm.workingDays}
+                            onChange={(e) => setDocRegForm((p) => ({ ...p, workingDays: e.target.value }))}
+                            required
+                          />
+                        </div>
+
+                        <div className="field-row">
+                          <div className="field">
+                            <label htmlFor="doc-reg-start">Start Time</label>
+                            <input
+                              id="doc-reg-start"
+                              type="time"
+                              value={docRegForm.startTime}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, startTime: e.target.value }))}
+                              required
+                            />
+                          </div>
+                          <div className="field">
+                            <label htmlFor="doc-reg-end">End Time</label>
+                            <input
+                              id="doc-reg-end"
+                              type="time"
+                              value={docRegForm.endTime}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, endTime: e.target.value }))}
+                              required
+                            />
+                          </div>
+                        </div>
+
+                        <div className="field-row">
+                          <div className="field">
+                            <label htmlFor="doc-reg-duration">Slot Duration (mins)</label>
+                            <input
+                              id="doc-reg-duration"
+                              type="number"
+                              min="10"
+                              max="120"
+                              value={docRegForm.slotDuration}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, slotDuration: e.target.value }))}
+                              required
+                            />
+                          </div>
+                          <div className="field">
+                            <label htmlFor="doc-reg-break">Break Time</label>
+                            <input
+                              id="doc-reg-break"
+                              type="text"
+                              placeholder="13:00-14:00"
+                              value={docRegForm.breakTime}
+                              onChange={(e) => setDocRegForm((p) => ({ ...p, breakTime: e.target.value }))}
+                            />
+                          </div>
+                        </div>
+
+                        {docError && (
+                          <div role="status" className="status status--error">
+                            {docError}
+                          </div>
+                        )}
+                        {docSuccess && (
+                          <div role="status" className="status status--success">
+                            {docSuccess}
+                          </div>
+                        )}
+
+                        <button type="submit" className="submit-btn" disabled={docLoading}>
+                          {docLoading ? 'Registering...' : 'Register Doctor'}
+                        </button>
+                      </form>
+                    </>
+                  )}
+                </>
+              ) : (
+                <div>
+                  <div
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      flexWrap: 'wrap',
+                      gap: '12px',
+                      marginBottom: '16px',
+                    }}
+                  >
+                    <div className="form-heading" style={{ marginBottom: 0, borderBottom: 0, paddingBottom: 0 }}>
+                      <h2>{doctorSession.doctorName}</h2>
+                      <p>
+                        {doctorSession.specialty} ({doctorSession.doctorId})
+                      </p>
+                    </div>
+                    <div style={{ display: 'flex', gap: '8px' }}>
+                      <button
+                        type="button"
+                        className="lang-switch__btn"
+                        onClick={() => fetchDoctorAppointments(doctorSession.doctorId)}
+                        disabled={docLoading}
+                      >
+                        {t.doctorRefreshBtn}
+                      </button>
+                      <button
+                        type="button"
+                        className="lang-switch__btn"
+                        onClick={() => {
+                          setDoctorSession(null)
+                          setDocAppointments([])
+                          setDocError('')
+                          setActiveTab('doctor')
+                        }}
+                      >
+                        {t.doctorLogoutBtn}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '16px' }}>
+                    {DOCTOR_STATUS_FILTERS.map((statusName) => (
+                      <button
+                        key={statusName}
+                        type="button"
+                        className={`lang-switch__btn ${docStatusFilter === statusName ? 'is-active' : ''}`}
+                        onClick={() => setDocStatusFilter(statusName)}
+                      >
+                        {statusName}
+                      </button>
                     ))}
                   </div>
-                )}
-              </div>
-            )}
-          </section>
-        )}
 
-        {activeTab === 'patients' && (
-          <section className="card">
-            {doctorSession ? (
-              <PatientManagement />
-            ) : (
-              <div className="form-heading">
-                <h2>{t.loginRequiredTitle}</h2>
-                <p>{t.loginRequiredPatients}</p>
-                <button
-                  type="button"
-                  className="submit-btn"
-                  style={{ maxWidth: '240px', marginTop: '14px' }}
-                  onClick={() => setActiveTab('doctor')}
-                >
-                  {t.goToDoctorPortal}
-                </button>
-              </div>
-            )}
-          </section>
-        )}
+                  {docError && (
+                    <div role="status" className="status status--error" style={{ marginBottom: '12px' }}>
+                      {docError}
+                    </div>
+                  )}
 
-        {activeTab === 'reports' && (
-          <section className="card">
-            {doctorSession ? (
-              <ReportsAnalytics />
-            ) : (
-              <div className="form-heading">
-                <h2>{t.loginRequiredTitle}</h2>
-                <p>{t.loginRequiredReports}</p>
-                <button
-                  type="button"
-                  className="submit-btn"
-                  style={{ maxWidth: '240px', marginTop: '14px' }}
-                  onClick={() => setActiveTab('doctor')}
-                >
-                  {t.goToDoctorPortal}
-                </button>
-              </div>
-            )}
-          </section>
-        )}
-      </main>
+                  {docLoading ? (
+                    <p>{t.loadingAppts}</p>
+                  ) : filteredDocAppointments.length === 0 ? (
+                    <p>{t.doctorNoAppts}</p>
+                  ) : (
+                    <div style={{ display: 'grid', gap: '10px' }}>
+                      {filteredDocAppointments.map((apt) => (
+                        <div
+                          key={apt.appointmentId}
+                          style={{
+                            border: '1px solid var(--border)',
+                            borderRadius: '10px',
+                            padding: '12px',
+                            background: '#ffffff',
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            flexWrap: 'wrap',
+                            gap: '12px',
+                          }}
+                        >
+                          <div>
+                            <div>
+                              <strong>{apt.patientName || apt.patientId}</strong> ({apt.appointmentId})
+                            </div>
+                            <div>
+                              {apt.date} at {apt.time} | Phone: {apt.phone || 'N/A'}
+                            </div>
+                            {apt.reason && <div>{apt.reason}</div>}
+                            <div>
+                              Status: <strong>{apt.status}</strong>
+                            </div>
+                          </div>
+
+                          <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+                            <button
+                              type="button"
+                              className="lang-switch__btn"
+                              disabled={updatingAptId === apt.appointmentId}
+                              onClick={() => updateAppointmentStatus(apt.appointmentId, 'Confirmed')}
+                            >
+                              {updatingAptId === apt.appointmentId ? t.updatingBtn : t.approveBtn}
+                            </button>
+                            <button
+                              type="button"
+                              className="lang-switch__btn"
+                              disabled={updatingAptId === apt.appointmentId}
+                              onClick={() => updateAppointmentStatus(apt.appointmentId, 'Rejected')}
+                            >
+                              {t.rejectBtn}
+                            </button>
+                            <button
+                              type="button"
+                              className="lang-switch__btn"
+                              disabled={updatingAptId === apt.appointmentId}
+                              onClick={() => updateAppointmentStatus(apt.appointmentId, 'Completed')}
+                            >
+                              {t.completeBtn}
+                            </button>
+                            <button
+                              type="button"
+                              className="lang-switch__btn"
+                              disabled={updatingAptId === apt.appointmentId}
+                              onClick={() => updateAppointmentStatus(apt.appointmentId, 'No-Show')}
+                            >
+                              {t.noShowBtn}
+                            </button>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </section>
+          )}
+
+          {activeTab === 'patients' && (
+            <section className="card">
+              {doctorSession ? (
+                <PatientManagement />
+              ) : (
+                <div className="form-heading">
+                  <h2>{t.loginRequiredTitle}</h2>
+                  <p>{t.loginRequiredPatients}</p>
+                  <button
+                    type="button"
+                    className="submit-btn"
+                    style={{ maxWidth: '240px', marginTop: '14px' }}
+                    onClick={() => setActiveTab('doctor')}
+                  >
+                    {t.goToDoctorPortal}
+                  </button>
+                </div>
+              )}
+            </section>
+          )}
+
+          {activeTab === 'reports' && (
+            <section className="card">
+              {doctorSession ? (
+                <ReportsAnalytics />
+              ) : (
+                <div className="form-heading">
+                  <h2>{t.loginRequiredTitle}</h2>
+                  <p>{t.loginRequiredReports}</p>
+                  <button
+                    type="button"
+                    className="submit-btn"
+                    style={{ maxWidth: '240px', marginTop: '14px' }}
+                    onClick={() => setActiveTab('doctor')}
+                  >
+                    {t.goToDoctorPortal}
+                  </button>
+                </div>
+              )}
+            </section>
+          )}
+        </main>
+      </div>
 
       <footer className="footer">
-        <p>{t.footer}</p>
+        <div className="footer__inner">
+          <div>
+            <h4 className="footer__title">{t.title}</h4>
+            <p className="footer__text">{t.subtitle}</p>
+          </div>
+          <div>
+            <h4 className="footer__title">{t.hoursTitle}</h4>
+            <p className="footer__text">{t.hoursLine1}</p>
+            <p className="footer__text">{t.hoursLine2}</p>
+          </div>
+          <div>
+            <h4 className="footer__title">{t.privacyTitle}</h4>
+            <p className="footer__text">{t.privacyLine}</p>
+          </div>
+        </div>
+        <div className="footer__bottom">
+          © {new Date().getFullYear()} {t.footer}
+        </div>
       </footer>
     </div>
   )
