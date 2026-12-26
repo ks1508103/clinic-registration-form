@@ -14,6 +14,7 @@
   --success-text: #065f46;
   --error-bg: #fef2f2;
   --error-text: #991b1b;
+  --shadow-card: 0 12px 32px rgba(15, 23, 42, 0.08);
 }
 
 *,
@@ -42,10 +43,15 @@ body {
 }
 
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
   background: linear-gradient(135deg, var(--navy) 0%, #0b4a5e 60%, var(--accent-hover) 100%);
   color: #ffffff;
   padding: 18px 24px;
   box-shadow: 0 4px 18px rgba(15, 53, 87, 0.14);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .header__inner {
@@ -74,6 +80,12 @@ body {
   font-weight: 700;
   display: grid;
   place-items: center;
+  box-shadow: 0 4px 14px rgba(13, 148, 136, 0.45);
+  transition: transform 0.2s ease;
+}
+
+.brand__badge:hover {
+  transform: scale(1.05);
 }
 
 .header h1 {
@@ -108,7 +120,11 @@ body {
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition: background 0.15s ease, color 0.15s ease, transform 0.12s ease;
+}
+
+.lang-switch__btn:hover {
+  background: rgba(255, 255, 255, 0.16);
 }
 
 .lang-switch__btn.is-active {
@@ -140,8 +156,14 @@ body {
   margin-top: 0;
   padding: 10px 12px;
   font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   background: transparent;
   color: var(--navy);
+}
+
+.tabs .submit-btn:hover:not(:disabled) {
+  background: rgba(13, 148, 136, 0.1);
 }
 
 .tabs .submit-btn.is-active {
@@ -155,7 +177,19 @@ body {
   border: 1px solid var(--border);
   border-radius: 18px;
   padding: 28px;
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  box-shadow: var(--shadow-card);
+  animation: fadeSlideUp 0.22s ease;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Today / This Week / This Month / Custom Range & slot pills inside cards */
@@ -163,6 +197,10 @@ body {
   background: #f1f7f7;
   color: var(--navy);
   border: 1px solid var(--border);
+}
+
+.card .lang-switch__btn:hover {
+  background: #e2f1f0;
 }
 
 .card .lang-switch__btn.is-active {
@@ -250,11 +288,21 @@ body {
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s ease;
+  transition: background 0.15s ease, transform 0.12s ease;
 }
 
 .submit-btn:hover:not(:disabled) {
   background: var(--accent-hover);
+}
+
+.submit-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.submit-btn:focus-visible,
+.lang-switch__btn:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
 }
 
 .submit-btn:disabled {
@@ -281,11 +329,46 @@ body {
   border: 1px solid #fecaca;
 }
 
+/* Upgraded 3-column clinical footer */
 .footer {
-  text-align: center;
-  padding: 18px;
+  margin-top: 40px;
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+  color: rgba(255, 255, 255, 0.85);
+  padding: 28px 20px 20px;
+  text-align: left;
+  border-top: 3px solid var(--accent);
+}
+
+.footer__inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.footer__title {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.footer__text {
+  margin: 0;
   font-size: 13px;
-  color: var(--muted);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.footer__bottom {
+  max-width: 960px;
+  margin: 18px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  text-align: center;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.65);
 }
 
 @media (max-width: 640px) {
@@ -299,5 +382,19 @@ body {
 
   .card {
     padding: 20px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .brand__badge,
+  .submit-btn,
+  .lang-switch__btn {
+    animation: none;
+    transition: none;
   }
 }
