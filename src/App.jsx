@@ -29,6 +29,15 @@ const LANGUAGES = [
   { code: 'mr', label: 'मराठी' },
 ]
 
+const DOCTOR_STATUS_FILTERS = [
+  'All',
+  'Pending',
+  'Confirmed',
+  'Completed',
+  'No-Show',
+  'Cancelled',
+]
+
 const TRANSLATIONS = {
   en: {
     title: 'ClinicCare',
@@ -104,7 +113,12 @@ const TRANSLATIONS = {
     approveBtn: 'Approve',
     rejectBtn: 'Reject',
     completeBtn: 'Complete',
+    noShowBtn: 'No-Show',
     updatingBtn: 'Updating...',
+    loginRequiredTitle: 'Login Required',
+    loginRequiredPatients: 'Please sign in via the Doctor Portal to access Patient Management.',
+    loginRequiredReports: 'Please sign in via the Doctor Portal to view Reports & Analytics.',
+    goToDoctorPortal: 'Go to Doctor Portal',
     footer: 'ClinicCare Patient Registration & Appointment System',
   },
   hi: {
@@ -181,7 +195,12 @@ const TRANSLATIONS = {
     approveBtn: 'मंजूर करें',
     rejectBtn: 'अस्वीकार करें',
     completeBtn: 'पूर्ण करें',
+    noShowBtn: 'नहीं आए',
     updatingBtn: 'अपडेट हो रहा है...',
+    loginRequiredTitle: 'लॉगिन आवश्यक है',
+    loginRequiredPatients: 'रोगी प्रबंधन देखने के लिए कृपया डॉक्टर पोर्टल से लॉगिन करें।',
+    loginRequiredReports: 'रिपोर्ट और विश्लेषण देखने के लिए कृपया डॉक्टर पोर्टल से लॉगिन करें।',
+    goToDoctorPortal: 'डॉक्टर पोर्टल पर जाएं',
     footer: 'ClinicCare रोगी पंजीकरण और अपॉइंटमेंट प्रणाली',
   },
   mr: {
@@ -258,7 +277,12 @@ const TRANSLATIONS = {
     approveBtn: 'मंजूर करा',
     rejectBtn: 'नाकारा',
     completeBtn: 'पूर्ण करा',
+    noShowBtn: 'गैरहजर',
     updatingBtn: 'अपडेट होत आहे...',
+    loginRequiredTitle: 'लॉगिन आवश्यक आहे',
+    loginRequiredPatients: 'रुग्ण व्यवस्थापन पाहण्यासाठी कृपया डॉक्टर पोर्टलमधून लॉगिन करा.',
+    loginRequiredReports: 'अहवाल आणि विश्लेषण पाहण्यासाठी कृपया डॉक्टर पोर्टलमधून लॉगिन करा.',
+    goToDoctorPortal: 'डॉक्टर पोर्टलवर जा',
     footer: 'ClinicCare रुग्ण नोंदणी आणि अपॉइंटमेंट प्रणाली',
   },
 }
@@ -309,7 +333,7 @@ function App() {
 
   const [doctors, setDoctors] = useState(DOCTORS)
   const [bookingForm, setBookingForm] = useState({
-    patientId: 'PAT-20261222-9248',
+    patientId: '',
     patientName: '',
     phone: '',
     doctorId: 'DR01',
@@ -324,7 +348,7 @@ function App() {
   const [bookingLoading, setBookingLoading] = useState(false)
   const [bookingStatus, setBookingStatus] = useState(null)
 
-  const [lookupPatientId, setLookupPatientId] = useState('PAT-20261222-9248')
+  const [lookupPatientId, setLookupPatientId] = useState('')
   const [appointments, setAppointments] = useState([])
   const [apptsLoading, setApptsLoading] = useState(false)
   const [apptMessage, setApptMessage] = useState(null)
@@ -339,6 +363,7 @@ function App() {
   const [docSuccess, setDocSuccess] = useState('')
   const [docLoading, setDocLoading] = useState(false)
   const [docAppointments, setDocAppointments] = useState([])
+  const [docStatusFilter, setDocStatusFilter] = useState('All')
   const [updatingAptId, setUpdatingAptId] = useState('')
   const [docRegForm, setDocRegForm] = useState({
     doctorName: '',
@@ -351,6 +376,13 @@ function App() {
     slotDuration: '30',
     breakTime: '13:00-14:00',
   })
+
+  const filteredDocAppointments =
+    docStatusFilter === 'All'
+      ? docAppointments
+      : docAppointments.filter(
+          (apt) => (apt.status || '').toLowerCase() === docStatusFilter.toLowerCase()
+        )
 
   const handleChange = (e) => {
     const { name, value } = e.target
@@ -566,7 +598,7 @@ function App() {
   }
 
   useEffect(() => {
-    if (activeTab === 'appointments') {
+    if (activeTab === 'appointments' && lookupPatientId.trim()) {
       fetchAppointments(lookupPatientId)
     }
   }, [activeTab])
@@ -633,6 +665,7 @@ function App() {
       }
       setDoctorSession(data)
       setDocPassword('')
+      setDocStatusFilter('All')
       await fetchDoctorAppointments(data.doctorId)
     } catch (err) {
       setDocError(err.message || 'Unable to reach server. Check if workflow is published.')
@@ -730,7 +763,7 @@ function App() {
       </header>
 
       <main className="container">
-        <div className="tabs" role="tablist" style={{ display: 'flex', gap: '8px', marginBottom: '16px', flexWrap: 'wrap' }}>
+        <div className="tabs" role="tablist">
           <button
             type="button"
             role="tab"
@@ -763,22 +796,27 @@ function App() {
           >
             {t.tabDoctor}
           </button>
-          <button
-            type="button"
-            role="tab"
-            className={`submit-btn ${activeTab === 'patients' ? 'is-active' : ''}`}
-            onClick={() => setActiveTab('patients')}
-          >
-            {t.tabPatients}
-          </button>
-          <button
-            type="button"
-            role="tab"
-            className={`submit-btn ${activeTab === 'reports' ? 'is-active' : ''}`}
-            onClick={() => setActiveTab('reports')}
-          >
-            {t.tabReports}
-          </button>
+
+          {doctorSession && (
+            <>
+              <button
+                type="button"
+                role="tab"
+                className={`submit-btn ${activeTab === 'patients' ? 'is-active' : ''}`}
+                onClick={() => setActiveTab('patients')}
+              >
+                {t.tabPatients}
+              </button>
+              <button
+                type="button"
+                role="tab"
+                className={`submit-btn ${activeTab === 'reports' ? 'is-active' : ''}`}
+                onClick={() => setActiveTab('reports')}
+              >
+                {t.tabReports}
+              </button>
+            </>
+          )}
         </div>
 
         {activeTab === 'register' && (
@@ -1068,6 +1106,7 @@ function App() {
                 <input
                   id="lookup-pid"
                   type="text"
+                  placeholder={t.bookPatientIdPlaceholder}
                   value={lookupPatientId}
                   onChange={(e) => setLookupPatientId(e.target.value)}
                 />
@@ -1077,7 +1116,7 @@ function App() {
                   type="button"
                   className="submit-btn"
                   onClick={() => fetchAppointments(lookupPatientId)}
-                  disabled={apptsLoading}
+                  disabled={apptsLoading || !lookupPatientId.trim()}
                 >
                   {apptsLoading ? t.loadingAppts : t.lookupBtn}
                 </button>
@@ -1104,12 +1143,14 @@ function App() {
                     <div
                       key={apptId}
                       style={{
-                        border: '1px solid #d0d7de',
-                        borderRadius: '8px',
+                        border: '1px solid var(--border)',
+                        borderRadius: '10px',
                         padding: '12px',
+                        background: '#ffffff',
                         display: 'flex',
                         justifyContent: 'space-between',
                         alignItems: 'center',
+                        flexWrap: 'wrap',
                         gap: '12px',
                       }}
                     >
@@ -1118,7 +1159,7 @@ function App() {
                         <div>{apt.date} at {apt.time} | {apt.reason}</div>
                         <div>Status: <strong>{apt.status}</strong></div>
                       </div>
-                      {apt.status !== 'Cancelled' && (
+                      {apt.status !== 'Cancelled' && apt.status !== 'Completed' && (
                         <button
                           type="button"
                           className="lang-switch__btn"
@@ -1356,7 +1397,7 @@ function App() {
                     marginBottom: '16px',
                   }}
                 >
-                  <div className="form-heading" style={{ marginBottom: 0 }}>
+                  <div className="form-heading" style={{ marginBottom: 0, textAlign: 'left' }}>
                     <h2>{doctorSession.doctorName}</h2>
                     <p>
                       {doctorSession.specialty} ({doctorSession.doctorId})
@@ -1378,11 +1419,26 @@ function App() {
                         setDoctorSession(null)
                         setDocAppointments([])
                         setDocError('')
+                        setActiveTab('doctor')
                       }}
                     >
                       {t.doctorLogoutBtn}
                     </button>
                   </div>
+                </div>
+
+                {/* Status filter pills */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '16px' }}>
+                  {DOCTOR_STATUS_FILTERS.map((statusName) => (
+                    <button
+                      key={statusName}
+                      type="button"
+                      className={`lang-switch__btn ${docStatusFilter === statusName ? 'is-active' : ''}`}
+                      onClick={() => setDocStatusFilter(statusName)}
+                    >
+                      {statusName}
+                    </button>
+                  ))}
                 </div>
 
                 {docError && (
@@ -1393,17 +1449,18 @@ function App() {
 
                 {docLoading ? (
                   <p>{t.loadingAppts}</p>
-                ) : docAppointments.length === 0 ? (
+                ) : filteredDocAppointments.length === 0 ? (
                   <p>{t.doctorNoAppts}</p>
                 ) : (
                   <div style={{ display: 'grid', gap: '10px' }}>
-                    {docAppointments.map((apt) => (
+                    {filteredDocAppointments.map((apt) => (
                       <div
                         key={apt.appointmentId}
                         style={{
-                          border: '1px solid #d0d7de',
-                          borderRadius: '8px',
+                          border: '1px solid var(--border)',
+                          borderRadius: '10px',
                           padding: '12px',
+                          background: '#ffffff',
                           display: 'flex',
                           justifyContent: 'space-between',
                           alignItems: 'center',
@@ -1449,6 +1506,14 @@ function App() {
                           >
                             {t.completeBtn}
                           </button>
+                          <button
+                            type="button"
+                            className="lang-switch__btn"
+                            disabled={updatingAptId === apt.appointmentId}
+                            onClick={() => updateAppointmentStatus(apt.appointmentId, 'No-Show')}
+                          >
+                            {t.noShowBtn}
+                          </button>
                         </div>
                       </div>
                     ))}
@@ -1461,13 +1526,43 @@ function App() {
 
         {activeTab === 'patients' && (
           <section className="card">
-            <PatientManagement />
+            {doctorSession ? (
+              <PatientManagement />
+            ) : (
+              <div className="form-heading">
+                <h2>{t.loginRequiredTitle}</h2>
+                <p>{t.loginRequiredPatients}</p>
+                <button
+                  type="button"
+                  className="submit-btn"
+                  style={{ maxWidth: '240px', marginTop: '14px' }}
+                  onClick={() => setActiveTab('doctor')}
+                >
+                  {t.goToDoctorPortal}
+                </button>
+              </div>
+            )}
           </section>
         )}
 
         {activeTab === 'reports' && (
           <section className="card">
-            <ReportsAnalytics />
+            {doctorSession ? (
+              <ReportsAnalytics />
+            ) : (
+              <div className="form-heading">
+                <h2>{t.loginRequiredTitle}</h2>
+                <p>{t.loginRequiredReports}</p>
+                <button
+                  type="button"
+                  className="submit-btn"
+                  style={{ maxWidth: '240px', marginTop: '14px' }}
+                  onClick={() => setActiveTab('doctor')}
+                >
+                  {t.goToDoctorPortal}
+                </button>
+              </div>
+            )}
           </section>
         )}
       </main>
