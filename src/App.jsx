@@ -730,7 +730,7 @@ function App() {
       </header>
 
       <main className="container">
-        <div className="tabs" role="tablist">
+        <div className="tabs" role="tablist" style={{ display: 'flex', gap: '8px', marginBottom: '16px', flexWrap: 'wrap' }}>
           <button
             type="button"
             role="tab"
